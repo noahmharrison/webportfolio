@@ -178,30 +178,19 @@
     </header>
 
     <section id="project-list">
-      <div class="sec-label"><span>In Progress</span><div class="line"></div></div>
+      <div class="sec-label"><span>Projects</span><div class="line"></div></div>
 
       <div class="project">
         <div class="project-top">
-          <h3>[Project title]</h3>
-          <span class="status">add more</span>
+          <h3>Threat Intel Daily Digest</h3>
+          <span class="status">Active</span>
         </div>
-        <div class="stack">[Tools / languages used]</div>
-        <p>[One or two sentences: what it does, why you built it, and one specific technical detail worth showing off.]</p>
-        <div class="placeholder-note">Replace this block with real details once it's built — what you configured, what broke, what you'd do differently.(delete this block after)</div>
-      </div>
-
-      <div class="sec-label" style="margin-top:8px;"><span>Add More</span><div class="line"></div></div>
-
-      <div class="project">
-        <div class="project-top">
-          <h3>[Project title]</h3>
-          <span class="status">[Completed]</span>
-        </div>
-        <div class="stack">[Tools / languages used]</div>
-        <p>[One or two sentences: what it does, why you built it, and one specific technical detail worth showing off.]</p>
+        <div class="stack">Python · GitHub Actions · Ollama · Google Apps Script · Discord</div>
+        <p>I wanted a daily security briefing without paid APIs or a computer left running. This service pulls from RSS feeds, CISA KEV and NIST NVD, filters and de-duplicates stories, and summarizes the top five with a local model for Discord and email. I built it with Claude’s help.</p>
+        <p><strong>What broke:</strong> GitHub’s scheduler started only two runs in the first 21 hours, so I added a Google Apps Script timer.</p>
+        <p><strong>What’s next:</strong> preventing database resets and keeping weekly roundups out of the top stories.</p>
         <div class="links">
-          <a href="#">Placeholder Link 1 →</a>
-          <a href="#">Placeholder Link 2 →</a>
+          <a href="https://github.com/noahmharrison/threat-intel-feed">View the code →</a>
         </div>
       </div>
     </section>
